@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2
+
+- Added a cached / uncached status to the description, shown on the stream type and add-on line. Cached streams show ✅ Cached and uncached streams show ⏳ Uncached.
+- The status is hidden when the cache state is unknown, so it never mislabels a stream.
+
 ## 1.0.1
 
 - Fixed the bitrate emoji (👾) appearing indented by one space when it was the only item on its line.
